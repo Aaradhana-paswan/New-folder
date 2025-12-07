@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ChatBot AI – Chat</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="chat-body">
+
+  <div class="chat-layout">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo-circle">🤖</div>
+        <div class="logo-text">
+          <div class="logo-title">ChatBot AI</div>
+          <div class="logo-subtitle">Private AI assistant</div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-pill">
+          <span class="user-avatar" id="user-avatar">U</span>
+          <div class="user-info">
+            <span id="current-user-name">User</span>
+            <span id="current-user-email" class="user-email"></span>
+          </div>
+        </div>
+        <button id="btn-signout" class="btn-outline">Sign out</button>
+      </div>
+    </header>
+
+    <!-- MAIN AREA -->
+    <main class="chat-main">
+      <!-- LEFT SIDEBAR (TOOLS) -->
+      <aside class="side-panel">
+        <div class="side-card">
+          <h3>Quick tools</h3>
+          <p class="muted-text small">
+            Use these buttons to quickly ask the bot something fun.
+          </p>
+          <div class="btn-row">
+            <button id="btn-joke" class="chip-btn">Tell me a joke</button>
+            <button id="btn-fact" class="chip-btn">Random fact</button>
+          </div>
+
+          <div class="divider"></div>
+
+          <h4>Weather helper</h4>
+          <input id="weatherCity" type="text" placeholder="City name (e.g. Delhi)">
+          <button id="btn-weather" class="btn-secondary full">
+            Get weather
+          </button>
+
+          <div class="divider"></div>
+
+          <label class="toggle-row">
+            <input id="ttsToggle" type="checkbox">
+            <span>Enable bot voice (TTS)</span>
+          </label>
+        </div>
+
+        <div class="side-card info-card">
+          <h4>About this chat</h4>
+          <p class="muted-text small">
+            • Your messages are stored under your account only.<br>
+            • Abusive messages are blocked automatically.<br>
+            • Close this tab to auto-sign-out.
+          </p>
+        </div>
+      </aside>
+
+      <!-- CHAT COLUMN -->
+      <section class="chat-column">
+        <header class="chat-header">
+          <div>
+            <h2 id="welcome" class="chat-title">Loading...</h2>
+            <p class="muted-text small">Ask anything, or try “weather in Mumbai”.</p>
+          </div>
+          <span id="typing" class="typing-indicator"></span>
+        </header>
+
+        <div id="messages" class="messages"></div>
+
+        <!-- COMPOSER -->
+        <div class="composer">
+          <div class="composer-left">
+            <button id="emoji-btn" class="icon-btn">😊</button>
+            <div id="emoji-picker" class="emoji-picker" style="display:none"></div>
+
+            <button id="attach-btn" class="icon-btn">📎</button>
+            <input id="fileInput" type="file" style="display:none">
+          </div>
+
+          <input id="msg-input" type="text" placeholder="Type a message..." disabled>
+
+          <div class="composer-right">
+            <button id="mic-btn" class="icon-btn">🎤</button>
+            <button id="send-btn" class="btn-primary" disabled>Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

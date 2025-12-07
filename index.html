@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ChatBot AI – Login</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-wrapper">
+    <!-- LEFT SIDE: text / features -->
+    <section class="auth-left">
+      <div class="brand-badge">🤖 ChatBot AI</div>
+      <h1>Welcome to your <span>personal AI buddy</span></h1>
+      <p class="auth-subtext">
+        Chat, learn, ask questions, and keep your notes in one place.
+        All conversations are private to your account.
+      </p>
+
+      <ul class="feature-list">
+        <li>✨ Instant answers to your questions</li>
+        <li>🌤 Simple weather and fun tools built in</li>
+        <li>🔐 Secure login with your own account</li>
+        <li>💬 Clean, distraction-free chat interface</li>
+      </ul>
+
+      <p class="auth-footer-text">
+        Tip: Close the tab or browser to sign out automatically.
+      </p>
+    </section>
+
+    <!-- RIGHT SIDE: login / signup -->
+    <section class="auth-right">
+      <div class="auth-card">
+        <div class="auth-tabs">
+          <button id="tab-login" class="tab-btn active">Log in</button>
+          <button id="tab-signup" class="tab-btn">Sign up</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="login-form" class="auth-form active">
+          <label>Email</label>
+          <input id="login-email" type="email" placeholder="you@example.com" required>
+
+          <label>Password</label>
+          <input id="login-pass" type="password" placeholder="••••••••" required>
+
+          <button type="button" id="btn-login" class="btn-primary full">
+            Log in
+          </button>
+          <button type="button" id="btn-reset" class="btn-link">
+            Forgot password?
+          </button>
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signup-form" class="auth-form">
+          <label>Display name</label>
+          <input id="signup-name" type="text" placeholder="Your name" required>
+
+          <label>Email</label>
+          <input id="signup-email" type="email" placeholder="you@example.com" required>
+
+          <label>Password (min 6 characters)</label>
+          <input id="signup-pass" type="password" placeholder="••••••••" required>
+
+          <button type="button" id="btn-signup" class="btn-primary full">
+            Create account
+          </button>
+          
+        </form>
+
+        <button type="button" id="btn-guest" class="btn-ghost full">
+          Continue as guest
+        </button>
+
+        <div id="auth-error" class="error-text"></div>
+      </div>
+
+      <p class="mini-footer">
+        By continuing, you agree not to send abusive or harmful messages.
+      </p>
+    </section>
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
